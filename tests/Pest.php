@@ -1,12 +1,5 @@
 <?php
 
-class Options {
-
-	public static function instance() {
-		return new self();
-	}
-}
-
 class Link {
 
 	public static function get_types_description() {
@@ -15,10 +8,6 @@ class Link {
 }
 
 class Output {
-
-	public static function init() {
-		return new self();
-	}
 
 	public function get( $display, $filter = false, $exists = false ) {
 		return array( 'de', 'en' );
@@ -43,8 +32,6 @@ class Text {
 	}
 }
 
-class_alias( Options::class, 'lloc\Msls\Options\Options' );
 class_alias( Link::class, 'lloc\Msls\Link\Link' );
-class_alias( Output::class, 'lloc\Msls\Frontend\Output' );
 class_alias( Select::class, 'lloc\Msls\Component\Input\Select' );
 class_alias( Text::class, 'lloc\Msls\Component\Input\Text' );

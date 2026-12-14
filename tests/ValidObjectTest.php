@@ -11,9 +11,8 @@ beforeAll(
 
 		Functions\stubs(
 			array(
-				'plugin_basename' => 'abc',
 				'__',
-				'selected'        => 'selected="selected"',
+				'selected' => 'selected="selected"',
 			)
 		);
 	}

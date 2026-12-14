@@ -5,8 +5,7 @@
   "license": "GPL-2.0-or-later",
   "homepage": "https://it.wordpress.org/plugins/mslsmenu/",
   "require": {
-    "php": ">=7.4",
-    "composer/installers": "^2.3"
+    "php": ">=7.4"
   },
   "require-dev": {
     "pestphp/pest": "^1.22",
@@ -32,12 +31,7 @@
       "@pest"
     ],
     "pest:coverage": "php -d xdebug.mode=coverage vendor/bin/pest --coverage",
-    "analyze": "vendor/bin/phpstan analyze",
-    "git-release": "bin/git-release.sh",
-    "build": [
-      "@composer update --no-dev",
-      "@git-release"
-    ]
+    "build": "bin/git-release.sh"
   },
   "authors": [
     {
@@ -55,18 +49,11 @@
   ],
   "config": {
     "allow-plugins": {
-      "composer/installers": true,
+      "composer/installers": false,
       "phpstan/extension-installer": true,
       "dealerdirect/phpcodesniffer-composer-installer": true,
       "pestphp/pest-plugin": true,
       "lloc/composer-i18n-scripts": true
-    }
-  },
-  "extra": {
-    "installer-paths": {
-      "vendor/{$vendor}/{$name}/": [
-        "type:wordpress-plugin"
-      ]
     }
   }
 }
