@@ -4,8 +4,7 @@
 .phpcs.cache
 .phpcs.xml.dist
 .phpstan.neon.dist
-.phpunit.result.cache
-.scrutinizer.yml
+.phpunit.cache
 /.git
 /.github
 /.idea

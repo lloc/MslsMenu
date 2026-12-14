@@ -6,9 +6,6 @@
     <file>MslsMenu.php</file>
     <file>tests/</file>
 
-    <exclude-pattern>bin/*</exclude-pattern>
-    <exclude-pattern>node_modules/*</exclude-pattern>
-    <exclude-pattern>vendor/*</exclude-pattern>
 
     <arg value="ps"/>
     <arg name="colors"/>

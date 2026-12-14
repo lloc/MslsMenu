@@ -11,7 +11,6 @@ beforeAll(
 
 		Functions\stubs(
 			array(
-				'plugin_basename' => 'abc',
 				'__',
 			)
 		);

@@ -15,8 +15,6 @@ jobs:
     steps:
       - name: Checkout project
         uses: actions/checkout@v7
-      - name: Composer dependencies
-        run: composer install --no-dev --no-interaction --optimize-autoloader
       - name: Composer build
         run: composer run-script build
       # "composer build" leaves the ready-to-ship distribution in ./mslsmenu
