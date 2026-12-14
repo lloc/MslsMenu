@@ -8,7 +8,7 @@
 - `bin/` contains release tooling (`bin/git-release.sh`); prefer extending scripts over one-off commands.
 
 ## Build, Test, and Development Commands
-- Run `composer install` after cloning to pull dev dependencies.
+- Run `composer install` after cloning to pull dev dependencies. The dev tooling (Pest 3) needs PHP 8.2+; the plugin itself still supports PHP 7.4, which `composer phpcs` checks.
 - `composer qa` runs the full gate: `phpcs`, `phpstan`, then `pest`.
 - `composer pest` executes the Pest suite with mocked WordPress APIs.
 - `composer phpcs` checks the WordPress coding standards and PHP 7.4 compatibility via `.phpcs.xml.dist`; `composer phpcbf` fixes what can be fixed automatically.

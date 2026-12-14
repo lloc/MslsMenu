@@ -8,7 +8,7 @@
     "php": ">=7.4"
   },
   "require-dev": {
-    "pestphp/pest": "^1.22",
+    "pestphp/pest": "^3.0",
     "brain/monkey": "^2.7.0",
     "phpstan/phpstan": "^2.2.0",
     "phpstan/extension-installer": "^1.4",
@@ -17,7 +17,7 @@
     "dealerdirect/phpcodesniffer-composer-installer": "^1.0",
     "wp-coding-standards/wpcs": "^3.1",
     "phpcompatibility/phpcompatibility-wp": "^2.1",
-    "lloc/composer-i18n-scripts": "^1.0",
+    "lloc/composer-i18n-scripts": "^1.0.1",
     "lloc/multisite-language-switcher": "^3.0"
   },
   "scripts": {
