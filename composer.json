@@ -9,7 +9,7 @@
     "composer/installers": "^2.3"
   },
   "require-dev": {
-    "pestphp/pest": "^3.0",
+    "pestphp/pest": "^5.5",
     "brain/monkey": "^2.7.0",
     "phpstan/phpstan": "^2.2.0",
     "phpstan/extension-installer": "^1.4",
